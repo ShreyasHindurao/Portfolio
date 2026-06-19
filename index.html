@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shreyas — Short-Form Video Editor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== STICKY NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">Shreyas<span class="dot">.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#work" class="nav-link">Work</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero">
+    <div class="container hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">Editor</div>
+        <h1 class="hero-title">
+          Hey, I'm <span class="glow-text">Shreyas</span>
+        </h1>
+        <p class="hero-subtitle">
+          I help creators, brands, startups, and businesses turn raw footage into engaging short-form content that boosts retention, engagement, and conversions.
+        </p>
+        <div class="hero-actions">
+          <a href="#" class="btn btn-primary">
+            Let's Talk
+          </a>
+        </div>
+      </div>
+    </div>
+    <!-- Orange glow orbs -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">About <span class="glow-text">Me</span></h2>
+      </div>
+      <div class="about-content">
+        <p class="about-text">
+          I'm a short-form video editor focused on creating high-retention content for creators and brands. I specialize in storytelling, motion graphics, smooth pacing, clean transitions, color grading, and engaging edits designed for Instagram Reels, YouTube Shorts, and TikTok.
+        </p>
+        <a href="#" class="btn btn-primary">
+          Hire Me
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Expertise</span>
+        <h2 class="section-title">Skills & <span class="glow-text">Tools</span></h2>
+      </div>
+      <div class="skills-grid">
+        <!-- Skill 1: DaVinci Resolve -->
+        <div class="skill-card">
+          <div class="skill-info">
+            <span class="skill-name">DaVinci Resolve</span>
+            <span class="skill-percent">70%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-bar" data-progress="70"></div>
+          </div>
+        </div>
+        <!-- Skill 2: Alight Motion -->
+        <div class="skill-card">
+          <div class="skill-info">
+            <span class="skill-name">Alight Motion</span>
+            <span class="skill-percent">65%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-bar" data-progress="65"></div>
+          </div>
+        </div>
+        <!-- Skill 3: Affinity Designer -->
+        <div class="skill-card">
+          <div class="skill-info">
+            <span class="skill-name">Affinity Designer <span class="learning-badge">Currently Learning</span></span>
+            <span class="skill-percent">3%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-bar" data-progress="3"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WORK SECTION ===== -->
+  <section class="work" id="work">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Portfolio</span>
+        <h2 class="section-title">My <span class="glow-text">Work</span></h2>
+      </div>
+      <div class="work-grid">
+        <!-- Card 1: Talking Head -->
+        <div class="work-card" data-video="assets/talking head portfolio video 1.mp4">
+          <video class="work-thumbnail" muted playsinline preload="metadata" src="assets/talking head portfolio video 1.mp4"></video>
+          <div class="work-overlay">
+            <div class="work-play-icon"><i class="fas fa-play"></i></div>
+            <h3 class="work-card-title">Talking Head</h3>
+          </div>
+        </div>
+        <!-- Card 2: Documentary -->
+        <div class="work-card" data-video="assets/documentary style portfolio 2.mp4">
+          <video class="work-thumbnail" muted playsinline preload="metadata" src="assets/documentary style portfolio 2.mp4"></video>
+          <div class="work-overlay">
+            <div class="work-play-icon"><i class="fas fa-play"></i></div>
+            <h3 class="work-card-title">Documentary</h3>
+          </div>
+        </div>
+        <!-- Card 3: SaaS -->
+        <div class="work-card" data-video="assets/saas explainer portfolio video 3.mp4">
+          <video class="work-thumbnail" muted playsinline preload="metadata" src="assets/saas explainer portfolio video 3.mp4"></video>
+          <div class="work-overlay">
+            <div class="work-play-icon"><i class="fas fa-play"></i></div>
+            <h3 class="work-card-title">SaaS</h3>
+          </div>
+        </div>
+        <!-- Card 4: Motion Graphics -->
+        <div class="work-card" data-video="assets/motion graphic portfolio video 4.mp4">
+          <video class="work-thumbnail" muted playsinline preload="metadata" src="assets/motion graphic portfolio video 4.mp4"></video>
+          <div class="work-overlay">
+            <div class="work-play-icon"><i class="fas fa-play"></i></div>
+            <h3 class="work-card-title">Motion Graphics</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES SECTION ===== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I Offer</span>
+        <h2 class="section-title">My <span class="glow-text">Services</span></h2>
+      </div>
+      <div class="services-grid">
+        <!-- Card 1 -->
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-film"></i></div>
+          <h3 class="service-title">SaaS Explainer Edits</h3>
+          <p class="service-level">Basic</p>
+          <p class="service-desc">Clear, concise explainers that break down complex SaaS products into engaging short-form content.</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-cubes"></i></div>
+          <h3 class="service-title">Motion Graphics</h3>
+          <p class="service-level">Basic to Advanced</p>
+          <p class="service-desc">Eye-catching animated titles, kinetic typography, and visual effects that elevate your brand story.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-user-tie"></i></div>
+          <h3 class="service-title">Talking Head Edits</h3>
+          <p class="service-level">Professional</p>
+          <p class="service-desc">Smooth cuts, engaging pacing, jump cuts, and b-roll integration for polished talking head content.</p>
+        </div>
+        <!-- Card 4 -->
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-earth-americas"></i></div>
+          <h3 class="service-title">Documentary Edits</h3>
+          <p class="service-level">Cinematic</p>
+          <p class="service-desc">Narrative-driven edits with immersive storytelling, atmospheric sound design, and cinematic color grading.</p>
+        </div>
+        <!-- Card 5 -->
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-scissors"></i></div>
+          <h3 class="service-title">Core Editing Essentials</h3>
+          <p class="service-level">Essential</p>
+          <p class="service-desc">Clean cuts, smooth transitions, seamless pacing, color correction, clear audio, and dynamic captions — the fundamentals that every great edit needs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VIDEO MODAL ===== -->
+  <div class="video-modal" id="videoModal">
+    <div class="video-modal-backdrop" id="modalBackdrop"></div>
+    <div class="video-modal-content">
+      <button class="video-modal-close" id="modalClose" aria-label="Close video">
+        <i class="fas fa-times"></i>
+      </button>
+      <div class="video-modal-player">
+        <video id="modalVideo" controls playsinline></video>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <p class="footer-name">Shreyas Hindurao</p>
+        <p class="footer-tagline">
+          Available for freelance work
+          <span class="status-dot"></span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
